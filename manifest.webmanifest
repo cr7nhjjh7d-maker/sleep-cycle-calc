@@ -1,0 +1,19 @@
+{
+ "name": "수면 골든타임 · 카페인 컷오프",
+ "short_name": "수면 골든타임",
+ "description": "90분 수면 사이클로 개운한 기상 골든타임을 찾고, 음료별 카페인 컷오프와 취침 때 남는 카페인을 계산합니다. 모든 계산은 기기 안에서, 로그인 없음.",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F4F3FA",
+ "theme_color": "#4053C9",
+ "categories": ["health", "utilities", "lifestyle"],
+ "icons": [
+  { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}
