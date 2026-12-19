@@ -1,6 +1,6 @@
 /* Service Worker — 수면 골든타임 · 카페인 컷오프 (같은 출처 정적 파일만 캐시, 외부 요청 없음) */
 'use strict';
-var VERSION = 'slc-pwa-20261219a';
+var VERSION = 'slc-pwa-20261219b';
 var PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './og-image.png'];
 
 self.addEventListener('install', function (e) {
