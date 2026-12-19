@@ -571,6 +571,10 @@ input[type="time"]:focus, input[type="number"]:focus { border-color: var(--accen
   .customrow { grid-template-columns: 1fr; }
   .btn { padding-left: 8px; padding-right: 8px; font-size: 12.3px; }
 }
+/* 결과 화면 하단 응원 1줄 (2026-12-19) */
+.cheer { margin: 16px 2px 2px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line);
+  background: var(--accent-soft); color: var(--ink); font-size: 13.5px; line-height: 1.6; font-weight: 600;
+  text-align: center; word-break: keep-all; overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: .001s !important; transition-duration: .001s !important; }
   html { scroll-behavior: auto; }
@@ -1078,6 +1082,8 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
         <p class="lede" data-i18n="fav.lede"></p>
         <div id="favList"></div>
       </div>
+
+      <p class="cheer" data-i18n="cheer"></p>
     </section>
 
     <!-- ══════════ 카페인 ══════════ -->
@@ -1165,6 +1171,8 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
         </div>
         <p class="chart-note" data-i18n="caf.chartNote"></p>
       </div>
+
+      <p class="cheer" data-i18n="cheer"></p>
     </section>
 
     <!-- ══════════ 기준·도구 ══════════ -->
@@ -1280,6 +1288,7 @@ I18N.ko = {
   brand: { title: '수면 골든타임', sub: '90분 사이클 · 카페인 컷오프' },
   navAria: '화면 탭',
   tab: { sleep: '수면', caf: '카페인', guide: '기준·도구' },
+  cheer: '수면은 미루면 그만큼 밀리는 일이에요. 오늘은 계산된 시간 중 하나라도 지켜 보세요.',
   dur: { hm: '{h}시간 {m}분', h: '{h}시간', m: '{m}분' },
   unit: { min: '분', mg: 'mg', drinks: '잔' },
 
@@ -1530,6 +1539,7 @@ I18N.en = {
   brand: { title: 'Sleep Golden Time', sub: '90-min cycles · Caffeine cutoff' },
   navAria: 'Screen tabs',
   tab: { sleep: 'Sleep', caf: 'Caffeine', guide: 'Basics & tools' },
+  cheer: 'Sleep is one thing you cannot catch up on later. Try to hit at least one of the times you just calculated tonight.',
   dur: { hm: '{h}h {m}min', h: '{h}h', m: '{m}min' },
   unit: { min: 'min', mg: 'mg', drinks: 'drinks' },
 
@@ -1780,6 +1790,7 @@ I18N.ja = {
   brand: { title: '睡眠ゴールデンタイム', sub: '90分サイクル・カフェインカットオフ' },
   navAria: '画面タブ',
   tab: { sleep: '睡眠', caf: 'カフェイン', guide: '基準・ツール' },
+  cheer: '睡眠は後回しにすると、その分ずれ込みます。今日は計算結果の時刻を一つだけでも守ってみましょう。',
   dur: { hm: '{h}時間{m}分', h: '{h}時間', m: '{m}分' },
   unit: { min: '分', mg: 'mg', drinks: '杯' },
 
@@ -2030,6 +2041,7 @@ I18N.zh = {
   brand: { title: '睡眠黄金时间', sub: '90分钟周期 · 咖啡因截止' },
   navAria: '页面标签',
   tab: { sleep: '睡眠', caf: '咖啡因', guide: '依据·工具' },
+  cheer: '睡眠拖欠了是补不回来的。今晚就按算出的时间里，先做到一个也好。',
   dur: { hm: '{h}小时{m}分钟', h: '{h}小时', m: '{m}分钟' },
   unit: { min: '分钟', mg: 'mg', drinks: '杯' },
 
